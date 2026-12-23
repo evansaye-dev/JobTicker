@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-cvm/
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+*.tsbuildinfo
+
+# Runtime data — never commit a live database or uploads
+app.db
+app.db-*
+blobs/
+
+# Local secrets and environment
+.env
+.env.*
+*.local

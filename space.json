@@ -1,0 +1,7 @@
+{
+  "entry": "client/dist/index.html",
+  "name": "JobTicker",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "job"
+}

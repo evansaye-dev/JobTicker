@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-heading: "Archivo", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0a1622;
+  --surface: #122334;
+  --surface2: #1a3049;
+  --text: #eef4fa;
+  --dim: #a3b8cc;
+  --border: #2b425c;
+  --accent: #a8c8e8;
+  --accent-strong: #7fb0dd;
+  --on-accent: #0c1e33;
+  --btn: #4a7fb5;
+  --btn-hover: #5f92c4;
+  --btn-fg: #ffffff;
+  --teal: #6fb3a8;
+  --rust: #d08a8a;
+  --coral: #7fb0dd;
+  --pink: #8fc1e9;
+  --green-bg: #0f2b2b;
+  --green-tx: #8fd0c2;
+  --green-bd: #3d8a7a;
+  --amber-bg: #2e2a1e;
+  --amber-tx: #e3cf9e;
+  --amber-bd: #9c8757;
+  --hl-bg: #1c3a5c;
+  --hl-tx: #d6e9fa;
+  --hl-bd: #6ea3d8;
+  --blue-bg: #17334f;
+  --blue-tx: #a8cdef;
+  --blue-bd: #4a739e;
+  --red-bg: #2f2229;
+  --red-tx: #e3a3a3;
+  --red-bd: #a35d5d;
+  --chip: #1a3049;
+  --input-bg: #0e1e30;
+  --spoiler-bg: #1a3049;
+  --sheen: linear-gradient(135deg, rgba(96,150,205,0.26), rgba(126,178,224,0.13) 42%, rgba(111,179,168,0.11) 78%);
+  --hero-gradient: linear-gradient(135deg, #1d4066 0%, #2f639b 38%, #4a8ab5 72%, #6fa8bf 100%);
+  --hero-gradient-soft: linear-gradient(135deg, #10253d 0%, #1d4066 50%, #274b63 100%);
+  --btn-gradient: linear-gradient(135deg, #2f5f8f 0%, #3f7ab3 55%, #5f9ec4 100%);
+  --btn-gradient-hover: linear-gradient(135deg, #386b9f 0%, #4a86c2 55%, #6fb0d4 100%);
+  --progress-fill: linear-gradient(90deg, #3f7ab3 0%, #5f9ec4 38%, #7fb8d4 72%, #8fc9bd 100%);
+  --track: #223c58;
+  --bar-bg: #0f2438;
+  --bar-bg2: #0a1622;
+  --bar-text: #eef4fa;
+  --bar-dim: #a3b8cc;
+  --bar-input: #1a3049;
+  --bar-border: #2b425c;
+  --hump-bg: #3f7ab3;
+  --hump-fg: #ffffff;
+  --radius: 20px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #edf3f8;
+  --surface: #ffffff;
+  --surface2: #e2ecf5;
+  --text: #16283d;
+  --dim: #5d748c;
+  --border: #c6d6e6;
+  --accent: #2f639b;
+  --accent-strong: #2f639b;
+  --on-accent: #ffffff;
+  --btn: #3f74ad;
+  --btn-hover: #2f639b;
+  --btn-fg: #ffffff;
+  --teal: #3d8a7a;
+  --rust: #b85c5c;
+  --coral: #4a86c2;
+  --pink: #5f9ec4;
+  --green-bg: #d9efe8;
+  --green-tx: #256d5c;
+  --green-bd: #7fc4b2;
+  --amber-bg: #f3ecd9;
+  --amber-tx: #7a5f22;
+  --amber-bd: #d3bd85;
+  --hl-bg: #dbeaf7;
+  --hl-tx: #1d4066;
+  --hl-bd: #6ea3d8;
+  --blue-bg: #dbeaf7;
+  --blue-tx: #2f639b;
+  --blue-bd: #a8c8e8;
+  --red-bg: #f7e3e3;
+  --red-tx: #9c3d3d;
+  --red-bd: #dfa8a8;
+  --chip: #e2ecf5;
+  --input-bg: #ffffff;
+  --spoiler-bg: #e2ecf5;
+  --sheen: linear-gradient(135deg, rgba(74,138,181,0.14), rgba(95,158,196,0.09) 42%, rgba(61,138,122,0.07) 78%);
+  --hero-gradient: linear-gradient(135deg, #1d4066 0%, #2f639b 38%, #4a8ab5 72%, #6fa8bf 100%);
+  --hero-gradient-soft: linear-gradient(135deg, #dbeaf7 0%, #cfe3f2 55%, #d9ecec 100%);
+  --btn-gradient: linear-gradient(135deg, #2f639b 0%, #3f7ab3 55%, #5f9ec4 100%);
+  --btn-gradient-hover: linear-gradient(135deg, #26537f 0%, #356ca3 55%, #4f92bd 100%);
+  --progress-fill: linear-gradient(90deg, #2f639b 0%, #4a8ab5 38%, #6fb0d4 72%, #5da892 100%);
+  --track: #cfdfec;
+  --bar-bg: #ffffff;
+  --bar-bg2: #edf3f8;
+  --bar-text: #16283d;
+  --bar-dim: #5d748c;
+  --bar-input: #e2ecf5;
+  --bar-border: #c6d6e6;
+  --hump-bg: #2f639b;
+  --hump-fg: #ffffff;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"],
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --bg: #edf3f8;
+    --surface: #ffffff;
+    --surface2: #e2ecf5;
+    --text: #16283d;
+    --dim: #5d748c;
+    --border: #c6d6e6;
+    --accent: #2f639b;
+    --accent-strong: #2f639b;
+    --on-accent: #ffffff;
+    --btn: #3f74ad;
+    --btn-hover: #2f639b;
+    --btn-fg: #ffffff;
+    --teal: #3d8a7a;
+    --rust: #b85c5c;
+    --coral: #4a86c2;
+    --pink: #5f9ec4;
+    --green-bg: #d9efe8;
+    --green-tx: #256d5c;
+    --green-bd: #7fc4b2;
+    --amber-bg: #f3ecd9;
+    --amber-tx: #7a5f22;
+    --amber-bd: #d3bd85;
+    --hl-bg: #dbeaf7;
+    --hl-tx: #1d4066;
+    --hl-bd: #6ea3d8;
+    --blue-bg: #dbeaf7;
+    --blue-tx: #2f639b;
+    --blue-bd: #a8c8e8;
+    --red-bg: #f7e3e3;
+    --red-tx: #9c3d3d;
+    --red-bd: #dfa8a8;
+    --chip: #e2ecf5;
+    --input-bg: #ffffff;
+    --spoiler-bg: #e2ecf5;
+    --sheen: linear-gradient(135deg, rgba(74,138,181,0.14), rgba(95,158,196,0.09) 42%, rgba(61,138,122,0.07) 78%);
+    --hero-gradient: linear-gradient(135deg, #1d4066 0%, #2f639b 38%, #4a8ab5 72%, #6fa8bf 100%);
+    --hero-gradient-soft: linear-gradient(135deg, #dbeaf7 0%, #cfe3f2 55%, #d9ecec 100%);
+    --btn-gradient: linear-gradient(135deg, #2f639b 0%, #3f7ab3 55%, #5f9ec4 100%);
+    --btn-gradient-hover: linear-gradient(135deg, #26537f 0%, #356ca3 55%, #4f92bd 100%);
+    --progress-fill: linear-gradient(90deg, #2f639b 0%, #4a8ab5 38%, #6fb0d4 72%, #5da892 100%);
+    --track: #cfdfec;
+    --bar-bg: #ffffff;
+    --bar-bg2: #edf3f8;
+    --bar-text: #16283d;
+    --bar-dim: #5d748c;
+    --bar-input: #e2ecf5;
+    --bar-border: #c6d6e6;
+    --hump-bg: #2f639b;
+    --hump-fg: #ffffff;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] { color-scheme: dark; }
+  :root:not([data-theme]) { color-scheme: dark; }
+}
+
+body {
+  background: var(--bg);
+  /* Ambient color wash, calmed down: two very soft blue radial
+     mists (steel blue top-left, pale aqua bottom-right) over the
+     base color, fixed so they stay while the page scrolls. Low
+     opacity on purpose — atmosphere, not a glow. */
+  background-image:
+    radial-gradient(60rem 28rem at 8% -6%, rgba(74, 138, 181, 0.18), transparent 62%),
+    radial-gradient(52rem 26rem at 96% 108%, rgba(95, 158, 196, 0.11), transparent 60%),
+    radial-gradient(40rem 20rem at 88% -4%, rgba(111, 179, 168, 0.07), transparent 60%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -0.011em;
+  -webkit-font-smoothing: antialiased;
+}
+.tnum { font-variant-numeric: tabular-nums; }
+::selection { background: #3f7ab3; color: #ffffff; }
+
+:focus-visible { outline: 3px solid var(--accent-strong, var(--accent)); outline-offset: 2px; }
+.kbd {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 1.35rem; padding: 0.1rem 0.32rem;
+  border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 999px;
+  background: var(--surface2); color: var(--dim);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px; font-weight: 700; line-height: 1.2;
+}
+
+/* Progress stays a hero element, but the fill is now a calm
+   blue → sky → pale aqua sweep with a soft blue glow instead of
+   the old four-stop neon run. */
+.jt-progress {
+  height: 1rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--track);
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.35);
+}
+.jt-progress > div {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--progress-fill);
+  box-shadow: 0 0 12px rgba(74, 138, 181, 0.35);
+  transition: width 0.45s ease-out;
+}
+.jt-progress-on-hero {
+  background: rgba(255,255,255,0.22);
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.25);
+}
+.jt-progress-on-hero > div {
+  background: #ffffff;
+  box-shadow: 0 0 12px rgba(255,255,255,0.55);
+}
+@media (prefers-reduced-motion: reduce) {
+  .jt-progress > div { transition: none; }
+}
+
+/* Gradient text + gradient button helpers — same fades, blue stops. */
+.jt-gradient-text {
+  background: var(--btn-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.jt-btn-gradient {
+  background-image: var(--btn-gradient);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(47, 99, 155, 0.30), 0 2px 6px rgba(95, 158, 196, 0.22);
+}
+.jt-btn-gradient:hover { background-image: var(--btn-gradient-hover); }
+
+/* Section headlines: Archivo Black, tight and large, with a
+   short gradient rule under every headline so sections announce
+   themselves. The rule is part of the headline element itself
+   (a bottom border would span the box; this stays headline-wide
+   via the inline-block span the components already render —
+   the pseudo-element draws at a fixed 3.25rem length). */
+.section-headline {
+  font-family: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  position: relative;
+}
+h1, h2, h3, .font-heading { font-family: var(--font-heading); }
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+@keyframes ticker-bar {
+  0% { transform: translateX(-110%); }
+  100% { transform: translateX(320%); }
+}
+@keyframes ticker-stream-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.listings-box { border: none; background: transparent; padding: 0; box-shadow: none; }
+
+.ticker-bar-fill { animation: ticker-bar 1.1s ease-in-out infinite; background: var(--progress-fill); }
+.ticker-stream-in { animation: ticker-stream-in 0.28s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-bar-fill, .ticker-stream-in { animation: none; }
+}
+
+/* Reddit-style dock morph: the full pill and the collapsed round
+   Home button swap with a short settle-in so the collapse on
+   scroll and the restore on tap read as one dock changing shape,
+   not two unrelated controls blinking. */
+@keyframes dock-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.jt-dock-in { animation: dock-in 0.22s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .jt-dock-in { animation: none; }
+}

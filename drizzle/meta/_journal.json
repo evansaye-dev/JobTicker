@@ -1,0 +1,265 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794986367536,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794986367536,
+      "tag": "0002_job_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794988629375,
+      "tag": "0003_add_discovery_flag_to_leads",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794990063298,
+      "tag": "0004_add_profile_picture_to_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1794992565672,
+      "tag": "0005_add_is_owner_to_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1794992565672,
+      "tag": "0006_add_users_and_current_user",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1794992565672,
+      "tag": "0007_add_captchas_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1794992654863,
+      "tag": "0008_add_acked_attention_to_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1794993282800,
+      "tag": "0009_admin_account_join_requests_password_resets",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1794994142137,
+      "tag": "0010_privacy_vault_sync_and_dismissed_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1795020998381,
+      "tag": "0011_add_requirements_to_leads",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1795038174047,
+      "tag": "0012_add_account_status_to_users",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1795038629783,
+      "tag": "0013_add_job_reports_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1795039310239,
+      "tag": "0014_join_request_email_and_onboarding_flag",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1795040801238,
+      "tag": "0015_one_time_actions_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1795041454650,
+      "tag": "0016_add_delivery_tracking_to_password_resets",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1795043053276,
+      "tag": "0017_email_verification_pay_type_exclusions",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1795046391488,
+      "tag": "0018_add_chat_messages_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1795051695244,
+      "tag": "0019_sessions_run_secrets_distance_pinning_tracker_stage",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1795052290837,
+      "tag": "0020_add_role_levels_and_work_setting_to_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1795052516229,
+      "tag": "0021_add_current_and_relative_level_to_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1795058408873,
+      "tag": "0022_add_code_attempt_counters",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1795060312621,
+      "tag": "0023_unique_username_and_auth_guards",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "6",
+      "when": 1795062182049,
+      "tag": "0024_medium_fixes_indexes_versions_email_change",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "6",
+      "when": 1795075711213,
+      "tag": "0025_add_archived_and_last_recheck_to_leads",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1795082132272,
+      "tag": "0026_crawl_inbox_and_import_guards",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "6",
+      "when": 1795085165134,
+      "tag": "0027_add_profile_id_to_crawl_inbox",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "6",
+      "when": 1795128835830,
+      "tag": "0028_add_awaiting_relink_to_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "6",
+      "when": 1795172060883,
+      "tag": "0029_add_geocode_cache",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "6",
+      "when": 1796713133364,
+      "tag": "0030_comprehensive_crawl_token_tracking",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "6",
+      "when": 1796714041738,
+      "tag": "0031_crawl_methods_registry_snapshots_lead_paths",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "6",
+      "when": 1796752406226,
+      "tag": "0032_edit_mode_layout_overrides_and_pins",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "6",
+      "when": 1796782428148,
+      "tag": "0033_add_hidden_feedback_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "6",
+      "when": 1796783913759,
+      "tag": "0034_add_archived_to_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "6",
+      "when": 1796785212069,
+      "tag": "0035_add_admin_approval_toggle_to_app_state",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "6",
+      "when": 1797306826006,
+      "tag": "0036_add_data_completeness_to_leads",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "6",
+      "when": 1797314417941,
+      "tag": "0037_add_claude_referrals_table",
+      "breakpoints": true
+    }
+  ]
+}

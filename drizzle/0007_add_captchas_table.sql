@@ -1,0 +1,5 @@
+CREATE TABLE captchas (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  answer TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);
